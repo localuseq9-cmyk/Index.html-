@@ -1,0 +1,96 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://bright-tapioca-053474.netlify.app/
+Subject: Child Quiz Game
+Date: Thu, 16 Apr 2026 23:53:25 +0500
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--6x9OU6z7vShjWghE1TT5UKM44JcAvwnQvNcOQg7M5x----"
+
+
+------MultipartBoundary--6x9OU6z7vShjWghE1TT5UKM44JcAvwnQvNcOQg7M5x----
+Content-Type: text/html
+Content-ID: <frame-40D93C777332FB5EF96320DE6AD6DCAE@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://bright-tapioca-053474.netlify.app/
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-a6c36de7-9149-4dae-b3b2-035350f4c672@mhtml.blink" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Child Quiz Game</title>
+
+
+</head>
+
+<body>
+
+<h1>🎮 Child Quiz Game</h1>
+
+<!-- PAGE 1 -->
+<div id="page1" class="page active">
+    <h2>Which child is best?</h2>
+
+    <div class="card">Huzaifa</div>
+    <div class="card">Noor</div>
+    <div class="card">Hassaan</div>
+    <div class="card">Hamza</div>
+    <div class="card">Hashir</div>
+
+    <button id="next1">Next ➜</button>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+    <h2>Who is more responsible?</h2>
+
+    <div class="card">Huzaifa</div>
+    <div class="card">Noor</div>
+    <div class="card">Hassaan</div>
+    <div class="card">Hamza</div>
+    <div class="card">Hashir</div>
+
+    <button id="next2">Next ➜</button>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="page">
+    <h2>Who is more handsome?</h2>
+
+    <div class="card">Huzaifa</div>
+    <div class="card">Noor</div>
+    <div class="card">Hassaan</div>
+    <div class="card">Hamza</div>
+    <div class="card">Hashir</div>
+
+    <h2 id="done" style="display:none;color:white;">🎉 Completed!</h2>
+</div>
+
+
+
+
+</body></html>
+------MultipartBoundary--6x9OU6z7vShjWghE1TT5UKM44JcAvwnQvNcOQg7M5x----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-a6c36de7-9149-4dae-b3b2-035350f4c672@mhtml.blink
+
+@charset "utf-8";
+
+body { margin: 0px; font-family: Arial, sans-serif; background: linear-gradient(135deg, rgb(116, 235, 213), rgb(159, 172, 230)); text-align: center; }
+
+h1 { color: white; margin-top: 20px; }
+
+.page { display: none; padding: 20px; }
+
+.active { display: block; }
+
+.card { background: white; margin: 10px auto; padding: 15px; width: 80%; max-width: 300px; border-radius: 15px; box-shadow: rgba(0, 0, 0, 0.2) 0px 5px 15px; cursor: pointer; transition: 0.3s; font-size: 18px; }
+
+.card:hover { transform: scale(1.05); }
+
+.big { transform: scale(1.3); background: gold; }
+
+button { margin-top: 20px; padding: 10px 20px; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; border-radius: 10px; background: rgb(51, 51, 51); color: white; font-size: 16px; display: none; }
+
+button:hover { background: black; }
+------MultipartBoundary--6x9OU6z7vShjWghE1TT5UKM44JcAvwnQvNcOQg7M5x------
